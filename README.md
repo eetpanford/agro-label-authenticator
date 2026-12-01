@@ -53,7 +53,6 @@ pip install -r requirements.txt
 
 streamlit run app.py
 
-
 ✨ What the MVP Does
 
 Quick Code / Label Check: Enter a product's Brand Name, EPA Registration Number, Batch/Lot Code, and Expiry Date to check against agrochemicals_registry.csv.
